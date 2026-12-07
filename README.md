@@ -114,7 +114,7 @@ npm install
 Buat database baru melalui PostgreSQL. Contoh:
 
 ```sql
-CREATE DATABASE db_event_kampus;
+CREATE DATABASE manajemen_event;
 ```
 
 Selanjutnya, impor struktur tabel dan data awal dari file `database.sql`:

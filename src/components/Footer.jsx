@@ -6,8 +6,8 @@ export default function Footer() {
     <footer className="mt-8 bg-navy py-8 text-footer-text print:hidden">
       <Container className="flex flex-wrap justify-between gap-4">
         <div>
-          <strong className="text-white">EventKampus</strong>
-          <div className="text-sm">Sistem Manajemen Event Kampus</div>
+          <strong className="text-white">SIMAK-Event</strong>
+          <div className="text-sm">Sistem Manajemen Event Kampus · Kelompok 6</div>
         </div>
         <div className="text-sm [&_a]:text-white">
           <Link href="/events">Jelajahi Event</Link> · <Link href="/register">Buat Akun</Link>

@@ -29,7 +29,7 @@ export default async function HomePage() {
             Kelola dan ikuti event kampus dalam satu tempat.
           </h1>
           <p className="max-w-[620px] text-[1.1rem] text-hero-text">
-            Dari seminar, workshop, hingga lomba — temukan kegiatan yang sesuai, daftar dalam hitungan detik,
+            Dari seminar, workshop, hingga lomba, temukan kegiatan event yang sesuai, daftar dalam hitungan detik,
             dan pantau kehadiran secara terstruktur.
           </p>
           <Actions className="mt-6">
@@ -66,7 +66,7 @@ export default async function HomePage() {
         </section>
 
         <section className="pt-10">
-          <Heading as="h2">Kenapa EventKampus?</Heading>
+          <Heading as="h2">Kenapa SIMAK-Event?</Heading>
           <Grid cols={4}>
             {FEATURES.map(([n, t, d]) => (
               <Card key={n}>

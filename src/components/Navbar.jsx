@@ -12,10 +12,12 @@ export default async function Navbar() {
     <header className="sticky top-0 z-20 border-b border-line bg-white print:hidden">
       <Container className="flex flex-wrap items-center gap-6 py-3">
         <Link href="/" className="flex items-center gap-2.5 text-[1.15rem] font-extrabold text-navy">
-          <span className="grid size-[34px] place-items-center rounded-[10px] bg-linear-to-br from-navy to-royal font-extrabold text-white">
-            E
-          </span>
-          EventKampus
+          <img
+            src="/assets/logo-simakevent.png"
+            alt="Logo SIMAK-Event"
+            className="h-10 w-auto object-contain"
+          />
+          SIMAK-Event
         </Link>
         <nav className="flex flex-1 flex-wrap gap-1">
           <Link className={NAV_LINK} href="/">Beranda</Link>

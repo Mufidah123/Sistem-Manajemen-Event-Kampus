@@ -4,8 +4,8 @@ import Footer from '@/components/Footer';
 
 export const metadata = {
   title: {
-    default: 'EventKampus — Sistem Manajemen Event Kampus',
-    template: '%s | EventKampus',
+    default: 'Sistem Manajemen Event Kampus',
+    template: '%s | SIMAK-Event',
   },
   description:
     'Platform pengelolaan event kampus: pendaftaran peserta, presensi QR Code, rating & ulasan, dan laporan kegiatan.',

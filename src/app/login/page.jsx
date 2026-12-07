@@ -18,7 +18,7 @@ export default async function LoginPage({ searchParams }) {
   const next = safeNext(sp.next) || '';
 
   return (
-    <AuthCard title="Masuk" subtitle="Masuk ke akun EventKampus Anda.">
+    <AuthCard title="Masuk" subtitle="Masuk ke akun SIMAK-Event Anda.">
       <Alert error={sp.error} success={sp.success} />
       <form action={login} className="grid gap-4">
         <input type="hidden" name="next" value={next} />
